@@ -1,0 +1,10 @@
+[Unit]
+Description=NightCoop room code on the CyberRichPresence Discord button
+
+[Service]
+ExecStart=/usr/bin/python3 -I %h/.local/bin/cyberrichpresence-nightcoop-room.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
